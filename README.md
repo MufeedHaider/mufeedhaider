@@ -1,29 +1,22 @@
-# Hi I'm Mufeed 👋
+# Hi, I'm Mufeed Haider Zaidi 👋
 
-👋 Hi, I'm a CS student with a knack for coding and problem-solving!
+AI/ML Engineer building MLOps pipelines, GenAI agents, and forecasting systems — from leakage-safe demand models to NASA microgravity-data dashboards.
 
-🚀 I dive into algorithms, data structures, and software development.
+- 🔭 Finishing my BS in Computer Science at FAST-NUCES Karachi (Aug 2022 – Jun 2026)
+- 🧠 Focused on MLOps, applied GenAI, and production-grade ML APIs — FastAPI, Docker, LightGBM/XGBoost, LangGraph
+- 🚀 Shipped 10+ end-to-end projects, including leakage-safe forecasting APIs, phone/voice AI agents, and a NASA Space Apps Challenge dashboard (2026 Local Winner, Global Nominee)
+- 🤝 Led sponsorships & operations for PROCOM, FAST-NUCES's flagship tech festival, as VP — PKR 1.1 Crore+ raised, the largest in its history
+- 📫 Let's connect — LinkedIn below
 
-Check out my projects!
+## 🌐 Connect with me
+<p align="left">
+<a href="https://www.linkedin.com/in/mufeed-zaidi/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
-Let’s connect and innovate together! 💡
+## 💻 Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-[![](https://visitcount.itsvg.in/api?id=MufeedHaider&icon=5&color=10)](https://visitcount.itsvg.in)
-
-## 🌐 Socials:
-<p><a href="https://www.linkedin.com/in/MUFEED ZAIDI/"><img src="https://img.shields.io/badge/mufeed-zaidi-673505214?style=flat-square&amp;labelColor=0077B5&amp;logo=LinkedIn&amp;link=https://www.linkedin.com/in/MUFEED ZAIDI/" alt="LinkedIn Badge"></a></p>
-
-# 💻 Tech Stack:
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=plastic&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MufeedHaider&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MufeedHaider&theme=radical&hide_border=false)<br/>
+## 📊 GitHub Stats
+![](https://github-readme-stats.vercel.app/api?username=MufeedHaider&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=MufeedHaider&theme=radical&hide_border=false)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=MufeedHaider&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MufeedHaider&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
