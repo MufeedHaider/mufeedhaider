@@ -2,7 +2,7 @@
 
 AI/ML Engineer building MLOps pipelines, GenAI agents, and forecasting systems — from leakage-safe demand models to NASA microgravity-data dashboards.
 
-- 🔭 Finishing my BS in Computer Science at FAST-NUCES Karachi (Aug 2022 – Jun 2026)
+- 🎓 BS in Computer Science, FAST-NUCES Karachi (Aug 2022 – Jun 2026)
 - 🧠 Focused on MLOps, applied GenAI, and production-grade ML APIs — FastAPI, Docker, LightGBM/XGBoost, LangGraph
 - 🚀 Shipped 10+ end-to-end projects, including leakage-safe forecasting APIs, phone/voice AI agents, and a NASA Space Apps Challenge dashboard (2026 Local Winner, Global Nominee)
 - 🤝 Led sponsorships & operations for PROCOM, FAST-NUCES's flagship tech festival, as VP — PKR 1.1 Crore+ raised, the largest in its history
