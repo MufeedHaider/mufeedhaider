@@ -1,12 +1,12 @@
 # Hi, I'm Mufeed Haider Zaidi 👋
 
-AI/ML Engineer building MLOps pipelines, GenAI agents, and forecasting systems — from leakage-safe demand models to NASA microgravity-data dashboards.
+AI/ML Engineer building MLOps pipelines, GenAI agents, and forecasting systems, from leakage-safe demand models to NASA microgravity data dashboards.
 
-- 🎓 BS in Computer Science, FAST-NUCES Karachi (Aug 2022 – Jun 2026)
-- 🧠 Focused on MLOps, applied GenAI, and production-grade ML APIs — FastAPI, Docker, LightGBM/XGBoost, LangGraph
+- 🎓 BS in Computer Science, FAST-NUCES Karachi (Aug 2022 to Jun 2026)
+- 🧠 Focused on MLOps, applied GenAI, and production grade ML APIs: FastAPI, Docker, LightGBM/XGBoost, LangGraph
 - 🚀 Shipped 10+ end-to-end projects, including leakage-safe forecasting APIs, phone/voice AI agents, and a NASA Space Apps Challenge dashboard (2026 Local Winner, Global Nominee)
-- 🤝 Led sponsorships & operations for PROCOM, FAST-NUCES's flagship tech festival, as VP — PKR 1.1 Crore+ raised, the largest in its history
-- 📫 Let's connect — LinkedIn below
+- 🤝 Led sponsorships and operations for PROCOM, FAST-NUCES's flagship tech festival, as VP. Raised PKR 1.1 Crore+, the largest in its history
+- 📫 Let's connect on LinkedIn below
 
 ## 🌐 Connect with me
 <p align="left">
